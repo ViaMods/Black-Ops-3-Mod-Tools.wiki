@@ -1,4 +1,5 @@
 **Quick Help**
+* [Weapon List](https://github.com/ViaMods/Black-Ops-3-Mod-Tools/wiki/Weapons-List)
 
 **Modding**
 
@@ -7,7 +8,7 @@
 **Multiplayer Maps**
 
 **Zombie Maps**
-* [Weapon List](https://github.com/ViaMods/Black-Ops-3-Mod-Tools/wiki/Weapons-List)
+
 
 **Error Fixing**
 
