@@ -10,4 +10,4 @@
 
 **Error Fixing**
 
-* [Fixing Game Sounds](https://github.com/ViaMods/Black-Ops-3-Mod-Tools/blob/master/tutorials/FixGameSounds.md)
+* [Fixing Game Sounds](https://github.com/ViaMods/Black-Ops-3-Mod-Tools/wiki/Fixing-Game-Sounds)
