@@ -1,19 +1,19 @@
 # Assault Rifles
 
-* ar_accurate
-* ar_accurate_upgraded
-* ar_cqb
-* ar_cqb_upgraded
-* ar_damage
-* ar_damage_upgraded
+* ar_accurate (ICR-1)
+* ar_accurate_upgraded (Illuminated Deanimator)
+* ar_cqb (HVK-30)
+* ar_cqb_upgraded (High Velocity Kicker)
+* ar_damage (Man-O-War)
+* ar_damage_upgraded (Dread Armada)
 * ar_famas
 * ar_garand
-* ar_standard
-* ar_standard_upgraded
-* ar_marksman
-* ar_marksman_upgraded
-* ar_longburst
-* ar_longburst_upgraded
+* ar_standard (KN-44)
+* ar_standard_upgraded (Anointed Avenger)
+* ar_marksman (Sheiva)
+* ar_marksman_upgraded (Cumulus Struggle)
+* ar_longburst (M8A7)
+* ar_longburst_upgraded (The Unspeakable)
 * ar_peacekeeper
 
 # Light Machine Guns
