@@ -53,8 +53,11 @@ function onPlayerSpawned()
 
 To break this code down, it does the following:
 When the file is first called (executed) by the engine, it will run the function **__init__()** by default. So because of this, we want to setup our callbacks straight away so we can start catching the player's in-game.
+
 We have setup callbacks for **on_connect();** and **on_spawned();** - *on_connect();* is called when a player is connecting to the game or server. *on_spawned();* is called every time a player spawns (the first initial spawn, or when they spawn after dying, etc.).
+
 When the player joins, we assign a "**clientid**" to them. This allows us to call or make edits to the player by using their ID (identifier).
+
 When a player spawns, we will write them a message in their *killfeed* by using the function "**iprintln(text);**".
 Tip: You want to make sure to reference self before calling "**iprintln(text);**" because if you don't, the text is then printed to all the players within the game!
 
@@ -75,6 +78,7 @@ scriptparsetree,scripts/mp/gametypes/_clientids.gsc
 *(The extra line is the line beginning with **scriptparsetree** - this defines the location of a GSC to be compiled into the FastFile)*
 
 Now we need to **compile** our mod and load up a game. To compile our mod, we will need to select the following functions on the Mod Tools Launcher.
+
 Within the parameters field, enter "**mp_mod.ff**" so we can compile our map into a FastFile.
 
 ![](http://image.prntscr.com/image/d13eb4dc5bfd415b8893c1d41d89d423.png)
