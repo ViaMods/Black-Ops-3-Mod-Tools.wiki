@@ -8,7 +8,7 @@
 **Multiplayer Maps**
 
 **Zombie Maps**
-
+* [Change Perk Limit](https://github.com/ViaMods/Black-Ops-3-Mod-Tools/wiki/Change-Perk-Limit)
 
 **Error Fixing**
 
